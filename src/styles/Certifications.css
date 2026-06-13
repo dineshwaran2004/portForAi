@@ -1,0 +1,131 @@
+/* --- Base Section with Lined Paper Effect --- */
+.cert-section {
+  /* Subtle lined paper background */
+  background-color: #F8FAFC;
+  background-image: repeating-linear-gradient(
+    transparent,
+    transparent 39px,
+    #CBD5E1 39px,
+    #CBD5E1 40px
+  );
+  padding: 80px 20px;
+  font-family: 'Inter', -apple-system, sans-serif;
+  display: flex;
+  justify-content: center;
+  min-height: 60vh;
+}
+
+.cert-container {
+  max-width: 900px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* --- Title Styling --- */
+.cert-title-wrapper {
+  margin-bottom: 60px;
+  background-color: #F8FAFC; /* Hides the lines behind the title box */
+}
+
+.cert-title {
+  color: #1A5CFF;
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: 4px;
+  border: 1px solid #1A5CFF;
+  padding: 12px 30px;
+  text-transform: uppercase;
+  margin: 0;
+  background-color: #FFFFFF; /* Makes it pop off the lines */
+}
+
+/* --- Grid Layout --- */
+.cert-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+/* --- Individual Card Styling --- */
+.cert-card {
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  width: 280px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease;
+}
+
+.cert-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Card Top Banners --- */
+.cert-banner {
+  height: 140px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* Custom backgrounds for each company */
+.bg-jio {
+  background-color: #2934D0; /* Jio Blue */
+}
+
+.bg-simplilearn {
+  background-color: #000000; /* Simplilearn Black */
+}
+
+.cert-logo {
+  max-width: 80%;
+  max-height: 80px;
+  object-fit: contain;
+}
+
+/* --- Card Bottom Content --- */
+.cert-content {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.cert-course-title {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #0F172A;
+}
+
+.cert-btn {
+  background-color: #1A5CFF;
+  color: #FFFFFF;
+  text-decoration: none;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 20px; /* Pill shape */
+  transition: background-color 0.2s ease;
+}
+
+.cert-btn:hover {
+  background-color: #0043DB;
+}
+
+/* --- Responsive Layout --- */
+@media (max-width: 650px) {
+  .cert-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+}

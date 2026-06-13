@@ -1,0 +1,170 @@
+.footer{
+  background:#081b35;
+  color:#fff;
+  padding:80px 8%;
+  min-height:100vh;
+}
+
+.contact-title{
+  display:flex;
+  justify-content:center;
+  margin-bottom:70px;
+}
+
+.contact-btn{
+  background:transparent;
+  color:#fff;
+  border:1px solid rgba(255,255,255,.2);
+  padding:14px 40px;
+  font-size:14px;
+  letter-spacing:4px;
+  cursor:pointer;
+}
+
+.footer-container{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:60px;
+}
+
+.footer-left h1{
+  font-size:80px;
+  line-height:1;
+  margin-bottom:20px;
+  font-weight:800;
+}
+
+.footer-left h1 span{
+  color:#4ea1ff;
+}
+
+.footer-left p{
+  color:#8ea1c5;
+  font-size:18px;
+  max-width:500px;
+  line-height:1.8;
+  margin-bottom:40px;
+}
+
+.contact-card{
+  display:flex;
+  align-items:center;
+  gap:20px;
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:20px;
+  padding:22px;
+  margin-bottom:20px;
+}
+
+.contact-card svg{
+  font-size:22px;
+  color:#4ea1ff;
+}
+
+.contact-card small{
+  display:block;
+  color:#7d8fb3;
+  letter-spacing:2px;
+  margin-bottom:5px;
+}
+
+.contact-card h4{
+  margin:0;
+  font-size:18px;
+}
+
+.footer-right h3{
+  color:#7d8fb3;
+  letter-spacing:3px;
+  margin-bottom:25px;
+}
+
+.social-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:18px;
+}
+
+.social-card{
+  display:flex;
+  align-items:center;
+  gap:18px;
+  text-decoration:none;
+  color:#fff;
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:18px;
+  padding:22px;
+  transition:.3s;
+}
+
+.social-card:hover{
+  transform:translateY(-5px);
+  border-color:#4ea1ff;
+  box-shadow:0 15px 30px rgba(78,161,255,.15);
+}
+
+.social-card svg{
+  font-size:28px;
+  color:#4ea1ff;
+}
+
+.social-card small{
+  display:block;
+  color:#7d8fb3;
+  letter-spacing:2px;
+  margin-bottom:4px;
+}
+
+.social-card h4{
+  margin:0;
+}
+
+.resume-btn{
+  margin-top:30px;
+  width:100%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+  padding:22px;
+  border-radius:20px;
+  background:#2f86ff;
+  color:#fff;
+  text-decoration:none;
+  font-weight:700;
+  transition:.3s;
+}
+
+.resume-btn:hover{
+  background:#1f75ed;
+}
+
+@media(max-width:900px){
+
+  .footer-container{
+    grid-template-columns:1fr;
+  }
+
+  .footer-left h1{
+    font-size:55px;
+  }
+
+  .social-grid{
+    grid-template-columns:1fr;
+  }
+
+}
+/* Make email contact card a clickable link without breaking its look */
+a.contact-card-link {
+  text-decoration: none;
+  color: #fff;
+  cursor: pointer;
+  transition: border-color .3s, box-shadow .3s;
+}
+
+a.contact-card-link:hover {
+  border-color: #4ea1ff;
+  box-shadow: 0 10px 25px rgba(78,161,255,.15);
+}

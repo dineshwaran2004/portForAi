@@ -1,0 +1,91 @@
+/* --- Base Section --- */
+.skills-section-simple {
+  background-color: #F4F7F9; /* Very light blue-gray background */
+  padding: 80px 20px;
+  font-family: 'Inter', -apple-system, sans-serif;
+  display: flex;
+  justify-content: center;
+}
+
+.skills-container-simple {
+  max-width: 1000px; /* Constrains the width so the grid doesn't stretch too far */
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* --- Title Styling --- */
+.skills-title-wrapper {
+  margin-bottom: 80px;
+}
+
+.skills-title {
+  color: #1A5CFF; /* Solid blue */
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: 4px; /* Spaces out the letters */
+  border: 2px solid #1A5CFF;
+  padding: 12px 40px;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+/* --- Grid Layout --- */
+.skills-grid-simple {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 columns */
+  row-gap: 60px;
+  column-gap: 40px;
+  width: 100%;
+}
+
+/* --- Individual Skill Item --- */
+.skill-item-simple {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  transition: transform 0.2s ease;
+}
+
+.skill-item-simple:hover {
+  transform: translateY(-5px); /* Slight jump effect on hover */
+}
+
+/* --- Icon & Text Styling --- */
+.skill-icon-simple {
+  width: 60px;
+  height: 60px;
+  object-fit: contain; /* Ensures icons aren't stretched */
+}
+
+.skill-name-simple {
+  margin: 0;
+  color: #64748B; /* Soft gray color for text */
+  font-size: 0.8rem;
+  letter-spacing: 3px;
+  font-weight: 500;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+/* --- Responsive Layout for Mobile/Tablets --- */
+@media (max-width: 900px) {
+  .skills-grid-simple {
+    grid-template-columns: repeat(3, 1fr); /* 3 columns on medium screens */
+  }
+}
+
+@media (max-width: 600px) {
+  .skills-grid-simple {
+    grid-template-columns: repeat(2, 1fr); /* 2 columns on phones */
+    row-gap: 40px;
+  }
+  
+  .skill-icon-simple {
+    width: 50px;
+    height: 50px;
+  }
+}

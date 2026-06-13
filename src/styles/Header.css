@@ -1,0 +1,116 @@
+/* Define standard colors based on the image */
+:root {
+  --primary-blue: #1A5CFF; /* Adjust to match exact blue if needed */
+  --text-dark: #111827;
+  --text-gray: #4B5563;
+  --bg-color: #FFFFFF;
+}
+
+.header {
+  width: 100%;
+  background-color: var(--bg-color);
+  border-bottom: 1px solid #F3F4F6; /* Faint line at the bottom */
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  height: 80px; /* Fixed height for active line alignment */
+}
+
+.header-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 24px;
+  height: 100%;
+}
+
+/* --- Logo Styling --- */
+.logo {
+  font-size: 1.75rem;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.logo-d {
+  color: var(--primary-blue);
+}
+
+.logo-w {
+  color: var(--text-dark);
+}
+
+/* --- Navigation Styling --- */
+.nav-menu {
+  height: 100%;
+}
+
+.nav-list {
+  display: flex;
+  list-style: none;
+  gap: 32px;
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  position: relative; /* Needed for the bottom blue line */
+  height: 100%;
+}
+
+.nav-item a {
+  text-decoration: none;
+  color: var(--text-gray);
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
+}
+
+.nav-item a:hover {
+  color: var(--primary-blue);
+}
+
+/* Active State (Blue Text & Underline) */
+.nav-item.active a {
+  color: var(--primary-blue);
+  font-weight: 600;
+}
+
+.nav-item.active::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background-color: var(--primary-blue);
+  border-top-left-radius: 3px;
+  border-top-right-radius: 3px;
+}
+
+/* --- Button Styling --- */
+.connect-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: var(--primary-blue);
+  color: #FFFFFF;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.connect-btn:hover {
+  background-color: #0043DB; /* Slightly darker blue on hover */
+}
+
+.send-icon {
+  width: 16px;
+  height: 16px;
+}

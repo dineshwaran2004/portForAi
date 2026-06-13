@@ -1,0 +1,151 @@
+/* Container for the whole section */
+.featured-wrapper {
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Main White Card */
+.featured-card {
+  background-color: #ffffff;
+  border: 1px solid #E5E7EB; /* Light gray border */
+  border-radius: 16px;
+  padding: 24px;
+  max-width: 1000px;
+  width: 100%;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+}
+
+.featured-label {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #0A192F;
+  margin: 0 0 20px 0;
+}
+
+/* Two-column layout inside the card */
+.featured-content-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: center;
+}
+
+/* Image Styling */
+.featured-image-container {
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.featured-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* Content & Typography */
+.featured-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.featured-title-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.featured-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #111827;
+  margin: 0;
+}
+
+.featured-badge {
+  background-color: #E8F0FE; /* Light blue */
+  color: #1A5CFF; /* Primary blue */
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+.featured-description {
+  font-size: 0.95rem;
+  color: #4B5563;
+  line-height: 1.6;
+  margin: 0 0 20px 0;
+}
+
+/* Features List (2 columns inside the details side) */
+.featured-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 24px 0;
+}
+
+.featured-list li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  color: #374151;
+  font-weight: 500;
+}
+
+.check-icon {
+  width: 16px;
+  height: 16px;
+  color: #1A5CFF; /* Blue checkmarks */
+  flex-shrink: 0;
+}
+
+/* Button Styling */
+.demo-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: #1A5CFF;
+  color: #ffffff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  width: max-content;
+}
+
+.demo-btn:hover {
+  background-color: #0043DB;
+}
+
+.link-icon {
+  width: 16px;
+  height: 16px;
+}
+
+/* Responsive Design for Mobile */
+@media (max-width: 768px) {
+  .featured-content-grid {
+    grid-template-columns: 1fr; /* Stack image and text vertically */
+    gap: 24px;
+  }
+  
+  .featured-list {
+    grid-template-columns: 1fr; /* Make list single column on very small screens if needed, or leave as 1fr 1fr */
+  }
+}
