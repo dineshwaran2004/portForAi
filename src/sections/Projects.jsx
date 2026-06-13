@@ -5,7 +5,7 @@ import '../styles/Projects.css';
 const portfolioData = [
   // 5 Pictures (Images)
   { id: 1, title: '', category: 'Posters', type: 'image', src: '/posterwork/Shop Ad.png' },
-  { id: 2, title: '', category: 'Posters', type: 'image', src: '/public/posterwork/Shop Ad2.png' },
+
   { id: 3, title: '', category: 'Posters', type: 'image', src: '/posterwork/Samsung Galaxy F16 5G (Vibing Blue, 128 GB) (8 GB RAM)_20260414_085124_0000.png' },
   { id: 4, title: '', category: 'Posters', type: 'image', src: '/posterwork/Vavipalayam , Tirupur_20260414_084910_0000.png' },
   { id: 5, title: '', category: 'Posters', type: 'image', src: '/posterwork/இந்தியன்.pdf_20260414_084957_0000_page-0001.jpg' },

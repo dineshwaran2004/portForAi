@@ -137,9 +137,9 @@
 
 .profile-image-container {
   position: relative;
-  width: 500px;  /* Increased size slightly */
+  width: 1200px;  /* Increased size slightly */
   height: 300px; /* Increased size slightly */
-  border-radius: 50%;
+  border-radius: 30%;
   background-color: #DDE7FF;
   display: flex;
   justify-content: center;
@@ -346,23 +346,74 @@
 .border-blue::after { background-color: #3B82F6; }
 .border-purple-light::after { background-color: #D946EF; }
 /* --- Responsive Design --- */
-@media (max-width: 1024px) {
+/* --- Base Responsive Fixes --- */
+.hero-section {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 5%; /* Use percentage padding */
+  box-sizing: border-box;
+}
+
+.hero-top-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+  align-items: center;
+}
+
+/* --- Profile Container Fix --- */
+.profile-image-container {
+  width: 100%;
+  max-width: 320px; /* Limits size on large screens */
+  aspect-ratio: 1 / 1;
+  margin: 0 auto;
+  border-radius: 50%;
+  background-color: #DDE7FF;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 8px solid white;
+  box-shadow: 0 20px 40px rgba(26, 92, 255, 0.1);
+  overflow: hidden; /* Keeps image inside circle */
+}
+
+/* --- Orbit Container Responsive Scaling --- */
+.orbit-container {
+  position: relative;
+  width: 250px;
+  height: 250px;
+  margin: 0 auto; /* Center on mobile */
+  transform: scale(0.9); /* Slight scale down for smaller phones */
+}
+
+/* --- Service Bar Responsive Fix --- */
+.hero-services-bar {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+  /* Ensure it doesn't break layout */
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.service-item {
+  flex: 0 0 250px; /* Prevents shrinking on mobile */
+}
+
+/* --- Mobile Specific Adjustments --- */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 3rem; /* Smaller title for mobile */
+  }
+  
   .hero-top-grid {
-    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .hero-left {
     text-align: center;
-    gap: 40px;
-  }
-  
-  .hero-left, .hero-actions, .social-links, .badge {
     align-items: center;
-    align-self: center;
-  }
-  
-  .hero-desc {
-    margin: 0 auto;
-  }
-  
-  .hero-services-bar {
-    flex-wrap: wrap;
   }
 }
